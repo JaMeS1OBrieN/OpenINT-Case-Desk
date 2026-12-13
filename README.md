@@ -1,83 +1,71 @@
+<div align="center">
+
 # OpenINT Case Desk
 
-A browser-based learning workspace for open-source intelligence (OSINT) reasoning, source evaluation and evidence confidence.
+**Investigate carefully. Connect the evidence. Think critically.**
 
-OpenINT Case Desk is built around a fictional investigation scenario. It gives you a place to organise observations, assess sources, consider alternative explanations and practise communicating what the evidence does—and does not—support.
+An interactive learning workspace for open-source intelligence concepts, evidence evaluation and analytical reasoning.
 
-The focus is on careful analysis, not collecting as much data as possible.
+[![HTML](https://img.shields.io/badge/HTML-5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+![Project](https://img.shields.io/badge/Project-Analysis%20Lab-64748b)
 
-## What you can explore
+</div>
 
-### Situation room
-- Explore a fictional scenario using event markers.
-- Review the sample assessment board.
-- Practise distinguishing an observed event from an interpretation of that event.
+---
 
-### Source register
-- Add sources to a case.
-- Assess source reliability and independence.
-- Consider how much confidence a source should contribute to an assessment.
+## Overview
 
-### Signal lab
-- Explore a synthetic Bluetooth-style device inventory.
-- Learn what received signal strength indication (RSSI) represents.
-- Consider why signal strength alone cannot establish an exact distance or identify a person.
+OpenINT Case Desk is a fictional investigation workspace designed to make information analysis more engaging and structured.
 
-### Case notebook
-- Record observations, assessments and alternative explanations separately.
-- Keep investigation notes organised.
-- Notes are saved in your browser's local storage on that device.
+Explore a scenario, organise sources, examine sample signals and build an assessment based on evidence. The emphasis is on critical thinking: understanding what information shows, questioning what it does not show and recognising uncertainty.
 
-### Method and ethics
-- Review a structured approach to collection, verification and assessment.
-- Consider privacy, uncertainty and responsible handling of information.
+## Explore the workspace
+
+| Module | What it offers |
+| --- | --- |
+| **Situation Room** | Explore a fictional scenario through a visual event overview. |
+| **Source Register** | Organise sources and consider reliability and independence. |
+| **Signal Lab** | Explore synthetic signal readings and learn what they can—and cannot—tell you. |
+| **Case Notebook** | Record observations, assessments and alternative explanations. |
+| **Method & Ethics** | Explore verification, confidence, privacy and responsible analysis. |
+
+## Why this project?
+
+Good analysis is about more than collecting information. It means checking sources, comparing evidence, considering alternative explanations and being honest about confidence.
+
+OpenINT Case Desk provides a practical environment to develop those habits.
 
 ## Getting started
 
-1. Open the repository's `index.html` file, or launch the deployed GitHub Pages site once Pages is enabled.
-2. Open it in a modern browser.
-3. Explore the sample scenario, add sources and practise writing an evidence-based assessment.
+1. Open **[index.html](./index.html)**.
+2. Launch it in a modern web browser.
+3. Explore the sample case and start building an assessment.
 
-No installation, build process, API key or backend server is required.
+No installation, build tools, API keys or backend are required.
 
-## What you'll learn
-
-- The difference between information, observation and assessment.
-- How to evaluate source reliability.
-- Why source independence matters.
-- How to communicate uncertainty and confidence.
-- Why alternative explanations should be considered.
-- What RSSI can and cannot tell you.
-- How privacy and ethics affect information analysis.
-
-## Technology
+## Built with
 
 - HTML
 - CSS
 - JavaScript
 - Browser local storage for notebook notes
 
-The app is a self-contained browser project. Notebook data stays in the browser's local storage and is not synchronised to a server.
+## Project scope
 
-## Safety, privacy and limitations
+All scenario and signal data is synthetic. The application does not connect to live intelligence feeds, scan Bluetooth devices, track people or integrate with external intelligence services. Notebook notes are stored in the browser's local storage on the device being used.
 
-- All scenario events and signal records are synthetic.
-- The app does not connect to live OSINT feeds.
-- It does not scan nearby Bluetooth devices.
-- It does not track people or devices.
-- It has no external intelligence-service integrations.
-- Sample signal readings are for learning and should not be treated as real-world location evidence.
+This is an educational prototype focused on analytical thinking and responsible information handling.
 
-This is an educational prototype, not a replica of the third-party tools that inspired the project.
+## What's next?
 
-## Ideas for future development
+The project can grow with more case studies, evidence challenges, timelines, source-comparison exercises and improved ways to organise and present findings.
 
-- Add guided case studies with progressively harder evidence.
-- Introduce structured confidence assessments.
-- Add timelines and source cross-checking exercises.
-- Improve export options for case notes.
-- Add more examples of misleading, incomplete or conflicting information.
+---
 
-## Project purpose
+<div align="center">
 
-OpenINT Case Desk is designed to build disciplined research and analytical habits: verify information, separate facts from assumptions, document uncertainty and respect privacy.
+**Better questions. Stronger evidence. Clearer thinking.**
+
+</div>
